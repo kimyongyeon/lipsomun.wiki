@@ -2,8 +2,12 @@
 * 계정 정보
 https://www.ipage.com
 
+***
+
 * ftp 주소
 ftp.lipsomun.info
+
+***
 
 * 배포방법
 초기화
