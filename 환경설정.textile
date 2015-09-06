@@ -15,6 +15,10 @@ git ftp init -u <user> -P ftp://host.example.com/public_html
 푸시
 git ftp push -u <user> -P ftp://host.example.com/public_html
 
+문서
+https://drive.google.com/folderview?id=0Bxs5Pf9KTAPTfmlwc1JMWmVwbW1zNWVKUUxrUjdmNm45S1FFUVdyNXJTTUlzY1JPMTQ4VlU&usp=sharing_eid
+
+
 다운로드
 https://bitnami.com/stack/xampp?utm_source=bitnami&utm_medium=installer&utm_campaign=XAMPP%2BInstaller
 
