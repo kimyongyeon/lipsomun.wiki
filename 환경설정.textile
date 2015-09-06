@@ -14,3 +14,13 @@ ftp.lipsomun.info
 git ftp init -u <user> -P ftp://host.example.com/public_html
 푸시
 git ftp push -u <user> -P ftp://host.example.com/public_html
+
+다운로드
+https://bitnami.com/stack/xampp?utm_source=bitnami&utm_medium=installer&utm_campaign=XAMPP%2BInstaller
+
+https://www.apachefriends.org/index.html
+
+http://sir.co.kr/
+
+http://sir.co.kr/g5_pds/3141
+
